@@ -89,6 +89,6 @@ Continuously improving my practical cybersecurity skills through security labs, 
 ## 📫 Connect With Me
 
 - **LinkedIn:** [Vibhaas Goud](https://www.linkedin.com/in/vibhaas-goud-97b009359/)
-- **Email:** [your-email@gmail.com](mailto:your-email@gmail.com)
+- **Email:** [pvibhaasgoud@gmail.com](mailto:pvibhaasgoud@gmail.com)
 
 
